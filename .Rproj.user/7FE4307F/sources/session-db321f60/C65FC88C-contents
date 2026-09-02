@@ -38,6 +38,27 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 <p>As an economics student, my coursework and project work focus on using raw data, regression analysis, and business technology to frame my understanding of economic questions and to support all types of decision-making. I also bring experience through my financial coordination as the Treasurer for the Miami DII Women's Club Hockey program & my leadership for the Women in Economics organization. After my graduation in 2027, I plan to utilize my fluency in economic decision-making to enter the world of financial planning & wealth management.</p>
 </section>
 <section>
+<h2>Experience</h2>
+<article>
+<h3>Student Employee, Goggin Ice Center, Miami University</h3>
+<p class="meta">Oct 2025 - Present</p>
+<ul>
+<li>I coordinate intramural league logistics, including scorekeeping, timing systems, and participant check-in.</li>
+<li>I work with referees, players, and facility staff to help games run smoothly and according to league rules.</li>
+<li>I use attention to detail, fast decision-making, and communication while managing live game operations.</li>
+</ul>
+</article>
+<article>
+<h3>Undergraduate Assistant, Farmer School of Business, Miami University</h3>
+<p class="meta">Aug 2025 - Dec 2025</p>
+<ul>
+<li>I mentored first-year business students by sharing academic resources, one-on-one guidance, and student insight.</li>
+<li>I prepared class materials, including presentations and structured discussions, to support student engagement and comprehension.</li>
+<li>I collaborated with faculty to facilitate in-class and out-of-class events and served as a point of contact for student questions.</li>
+</ul>
+</article>
+</section>
+<section>
 <h2>Skills</h2>
 <h3>Analytics &amp; Economics</h3>
 <ul class="chips">
@@ -68,7 +89,10 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </ul>
 </section>
 <section>
-<h2>Projects</h2>
+<h2>Education</h2>
+<p>
+<strong>Miami University of Ohio</strong>, Bachelor of Science in Business, Major in Business Economics, Minor in Business Analytics <span class="meta">Expected Graduation 2027</span>
+</p>
 </section>
 <section>
 <h2>Coursework</h2>
@@ -86,31 +110,7 @@ h3 { margin: 1.25rem 0 0.25rem; font-size: 1.1rem; }
 </ul>
 </section>
 <section>
-<h2>Experience</h2>
-<article>
-<h3>Student Employee, Goggin Ice Center, Miami University</h3>
-<p class="meta">Oct 2025 - Present</p>
-<ul>
-<li>I coordinate intramural league logistics, including scorekeeping, timing systems, and participant check-in.</li>
-<li>I work with referees, players, and facility staff to help games run smoothly and according to league rules.</li>
-<li>I use attention to detail, fast decision-making, and communication while managing live game operations.</li>
-</ul>
-</article>
-<article>
-<h3>Undergraduate Assistant, Farmer School of Business, Miami University</h3>
-<p class="meta">Aug 2025 - Dec 2025</p>
-<ul>
-<li>I mentored first-year business students by sharing academic resources, one-on-one guidance, and student insight.</li>
-<li>I prepared class materials, including presentations and structured discussions, to support student engagement and comprehension.</li>
-<li>I collaborated with faculty to facilitate in-class and out-of-class events and served as a point of contact for student questions.</li>
-</ul>
-</article>
-</section>
-<section>
-<h2>Education</h2>
-<p>
-<strong>Miami University of Ohio</strong>, Bachelor of Science in Business, Major in Business Economics, Minor in Business Analytics <span class="meta">Expected Graduation 2027</span>
-</p>
+<h2>Projects</h2>
 </section>
 </main>
 </body>
